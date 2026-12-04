@@ -48,6 +48,7 @@ public class JwtAuthenticationTokenFilter extends OncePerRequestFilter {
             requestURI.equals("/api/proxy/download") ||
             requestURI.equals("/api/proxy/preview") ||
             requestURI.startsWith("/api/flood/") ||
+            requestURI.equals("/api/runoff/reservoirs") ||
             requestURI.equals("/favicon.ico")) {
             filterChain.doFilter(request, response);
             return;

@@ -89,6 +89,7 @@ public class SecurityConfiguration {
                             "/api/proxy/download",
                             "/api/proxy/preview",
                             "/api/flood/**",
+                            "/api/runoff/reservoirs",
                             "/favicon.ico",
                             "/error"
                         ).permitAll()
